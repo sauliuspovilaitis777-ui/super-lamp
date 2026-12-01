@@ -30,8 +30,11 @@ PROMPT = (
 def post(url, body, headers):
     req = urllib.request.Request(url, json.dumps(body).encode(),
                                  {"Content-Type": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}")
 
 
 def ask_openai(prompt, key, model):
@@ -122,7 +125,7 @@ def main():
                                    home=key[1], away=key[2])
             try:
                 raw = "1:0" if dry else fn(prompt, k, model)
-            except (urllib.error.URLError, KeyError, ValueError) as e:
+            except (urllib.error.URLError, KeyError, ValueError, RuntimeError) as e:
                 print(f"! {name} / {key}: {e}", file=sys.stderr)
                 continue
             sc = parse_score(raw)

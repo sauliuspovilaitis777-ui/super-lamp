@@ -10,8 +10,10 @@ Reikalingi kintamieji (neprivalomi tiekėjai praleidžiami, jei nėra rakto):
   ANTHROPIC_API_KEY, ANTHROPIC_MODEL
   GEMINI_API_KEY,   GEMINI_MODEL
 Kiti:
-  WINDOW_HOURS (numatyta 24) – klausiama rungtynių, prasidedančių per tiek valandų
+  ASK_HOUR (numatyta 10) – nuo kelintos valandos (Lietuvos laiku) klausiama
+  FORCE_ASK=1 – klausti nepaisant valandos (rankiniam paleidimui)
   DRY_RUN=1 – nekviečia API, įrašo bandomąją prognozę 1:0
+Klausiama TIK šiandienos rungtynių, kurios dar neprasidėjo.
 """
 import csv, json, os, re, sys, urllib.request, urllib.error
 from datetime import datetime, timedelta
@@ -95,8 +97,11 @@ def read(path):
 
 def main():
     now = datetime.now(TZ)
-    window = timedelta(hours=int(os.environ.get("WINDOW_HOURS", "24")))
     dry = os.environ.get("DRY_RUN") == "1"
+    ask_hour = int(os.environ.get("ASK_HOUR", "10"))
+    if now.hour < ask_hour and not dry and os.environ.get("FORCE_ASK") != "1":
+        print(f"Dar nelaikas: klausiama nuo {ask_hour}:00 (Lietuvos laiku), dabar {now:%H:%M}.")
+        return
     active = {}
     for name, (fn, kvar, mvar) in PROVIDERS.items():
         key, model = os.environ.get(kvar), os.environ.get(mvar)
@@ -114,8 +119,8 @@ def main():
     for fx in fixtures:
         key = (fx["Data"].strip(), fx["Šeimininkai"].strip(), fx["Svečiai"].strip())
         ko = kickoff(fx)
-        if not (now < ko <= now + window):
-            continue
+        if not (ko.date() == now.date() and now < ko):
+            continue  # klausiame tik šiandienos rungtynių, kurios dar neprasidėjo
         row = existing.setdefault(key, {"Data": key[0], "Šeimininkai": key[1],
                                         "Svečiai": key[2], "Rezultatas": ""})
         for name, (fn, k, model) in active.items():

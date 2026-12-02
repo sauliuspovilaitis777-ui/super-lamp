@@ -77,6 +77,12 @@ def ask_perplexity(prompt, key, model):
     if not parts:
         raise KeyError("output_text")
     return "\n".join(parts)
+def ask_grok(prompt, key, model):
+    base = os.environ.get("XAI_BASE_URL") or "https://api.x.ai/v1"
+    d = post(base.rstrip("/") + "/chat/completions",
+             {"model": model, "messages": [{"role": "user", "content": prompt}]},
+             {"Authorization": "Bearer " + key})
+    return d["choices"][0]["message"]["content"]
 
 PROVIDERS = {  # rodomas pavadinimas -> (funkcija, rakto kintamasis, modelio kintamasis)
     "ChatGPT": (ask_openai, "OPENAI_API_KEY", "OPENAI_MODEL"),

@@ -61,10 +61,28 @@ def ask_gemini(prompt, key, model):
     return d["candidates"][0]["content"]["parts"][0]["text"]
 
 
+def ask_perplexity(prompt, key, model):
+    # Perplexity Agent API (Sonar Chat Completions pakeitėjas)
+    d = post("https://api.perplexity.ai/v1/agent",
+             {"model": model, "input": prompt},
+             {"Authorization": "Bearer " + key})
+    if isinstance(d.get("output_text"), str) and d["output_text"].strip():
+        return d["output_text"]
+    parts = []
+    for item in d.get("output", []):
+        if item.get("type") == "message":
+            for c in item.get("content", []):
+                if c.get("type") == "output_text":
+                    parts.append(c.get("text", ""))
+    if not parts:
+        raise KeyError("output_text")
+    return "\n".join(parts)
+
 PROVIDERS = {  # rodomas pavadinimas -> (funkcija, rakto kintamasis, modelio kintamasis)
     "ChatGPT": (ask_openai, "OPENAI_API_KEY", "OPENAI_MODEL"),
     "Claude": (ask_anthropic, "ANTHROPIC_API_KEY", "ANTHROPIC_MODEL"),
     "Gemini": (ask_gemini, "GEMINI_API_KEY", "GEMINI_MODEL"),
+  "Perplexity": (ask_perplexity, "PERPLEXITY_API_KEY", "PERPLEXITY_MODEL")
 }
 
 

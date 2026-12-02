@@ -130,7 +130,7 @@ def main():
         return
     active = {}
     for name, (fn, kvar, mvar) in PROVIDERS.items():
-        key, model = os.environ.get(kvar), os.environ.get(mvar)
+        key, model = (os.environ.get(kvar) or "").strip(), (os.environ.get(mvar) or "").strip()
         if dry or (key and model):
             active[name] = (fn, key, model)
         elif key and not model:

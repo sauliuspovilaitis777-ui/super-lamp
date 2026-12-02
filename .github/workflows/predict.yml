@@ -22,6 +22,9 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           PERPLEXITY_MODEL: ${{ vars.PERPLEXITY_MODEL }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          XAI_MODEL: ${{ vars.XAI_MODEL }}
+          
           ASK_HOUR: "10"
           FORCE_ASK: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: Išsaugoti rezultatus

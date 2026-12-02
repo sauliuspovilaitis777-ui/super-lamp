@@ -1,7 +1,7 @@
 name: AI prognozės
 on:
   schedule:
-    - cron: "0 7,8,9 * * *"
+    - cron: "0 7,27,47, 7-9 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -20,7 +20,7 @@ jobs:
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          ASK_HOUR: "10"
+          ASK_HOUR: "8"
           FORCE_ASK: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: Išsaugoti rezultatus
         run: |

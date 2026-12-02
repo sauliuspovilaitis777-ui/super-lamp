@@ -156,7 +156,7 @@ def main():
                                    home=key[1], away=key[2])
             try:
                 raw = "1:0" if dry else fn(prompt, k, model)
-            except (urllib.error.URLError, KeyError, ValueError, RuntimeError) as e:
+            except Exception as e:
                 print(f"! {name} / {key}: {e}", file=sys.stderr)
                 continue
             sc = parse_score(raw)

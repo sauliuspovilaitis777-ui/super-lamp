@@ -88,7 +88,8 @@ PROVIDERS = {  # rodomas pavadinimas -> (funkcija, rakto kintamasis, modelio kin
     "ChatGPT": (ask_openai, "OPENAI_API_KEY", "OPENAI_MODEL"),
     "Claude": (ask_anthropic, "ANTHROPIC_API_KEY", "ANTHROPIC_MODEL"),
     "Gemini": (ask_gemini, "GEMINI_API_KEY", "GEMINI_MODEL"),
-  "Perplexity": (ask_perplexity, "PERPLEXITY_API_KEY", "PERPLEXITY_MODEL")
+  "Perplexity": (ask_perplexity, "PERPLEXITY_API_KEY", "PERPLEXITY_MODEL"),
+    "Grok": (ask_grok, "XAI_API_KEY", "XAI_MODEL"),
 }
 
 

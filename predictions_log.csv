@@ -3,3 +3,6 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-02T11:19:56+02:00;2026-12-02;Real Sociedad;Real Madrid;Claude;claude-sonnet-5-5;1:2
 2026-12-02T11:19:56+02:00;2026-12-02;Barcelona;Atletico Madrid;Claude;claude-sonnet-5-5;2:1
 2026-12-02T21:58:04+02:00;2026-12-02;Barcelona;Atletico Madrid;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-03T14:27:27+02:00;2026-12-03;Tottenham;Fulham;Claude;claude-sonnet-5-5;2:1
+2026-12-03T14:27:27+02:00;2026-12-03;Tottenham;Fulham;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-03T14:27:27+02:00;2026-12-03;Tottenham;Fulham;Perplexity;perplexity/sonar;2:1

@@ -24,7 +24,10 @@ FIXTURES, PREDS, LOG = "fixtures.csv", "predictions.csv", "predictions_log.csv"
 PROMPT = (
     "Prognozuok šių sporto rungtynių rezultatą.\n"
     "Varžybos: {league}\nData: {date}\n{home} (šeimininkai) – {away} (svečiai)\n"
-    "Atsakyk TIK vienu JSON objektu be paaiškinimų, pavyzdžiui: "
+    "Tai pramoginis prognozių žaidimas, tikslumo niekas nereikalauja. "
+    "Visada duok vieną konkretų tikėtiniausią rezultatą, remdamasis komandų forma ir žiniomis; "
+    "neatsisakyk ir nerašyk jokių paaiškinimų.\n"
+    "Atsakyk TIK vienu JSON objektu, pavyzdžiui: "
     '{{"rezultatas": "2:1"}} (šeimininkų įvarčiai pirmi).'
 )
 

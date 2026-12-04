@@ -1,0 +1,23 @@
+name: Rezultatai
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python results.py
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+      - name: Išsaugoti rezultatus
+        run: |
+          git config user.name "prognozes-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add results.csv
+          git diff --cached --quiet || (git commit -m "Nauji rezultatai" && git pull --rebase && git push)

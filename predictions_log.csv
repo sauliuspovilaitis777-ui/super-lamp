@@ -152,3 +152,83 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-05T10:19:14+02:00;2026-12-05;Brentford;Manchester City;Gemini;gemini-3.5-flash-lite;1:3
 2026-12-05T10:19:14+02:00;2026-12-05;Brentford;Manchester City;Perplexity;perplexity/sonar;1:2
 2026-12-05T10:19:14+02:00;2026-12-05;Brentford;Manchester City;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Genoa;Torino;ChatGPT;gpt-6-luna;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Genoa;Torino;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Genoa;Torino;Gemini;gemini-3.5-flash-lite;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Genoa;Torino;Perplexity;perplexity/sonar;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Genoa;Torino;Grok;grok-4.7;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Osasuna;Elche;ChatGPT;gpt-6-luna;1:0
+2026-12-06T10:16:02+02:00;2026-12-06;Osasuna;Elche;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Osasuna;Elche;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Osasuna;Elche;Perplexity;perplexity/sonar;1:0
+2026-12-06T10:16:02+02:00;2026-12-06;Osasuna;Elche;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Everton;Fulham;ChatGPT;gpt-6-luna;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Everton;Fulham;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Everton;Fulham;Gemini;gemini-3.5-flash-lite;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Everton;Fulham;Perplexity;perplexity/sonar;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Everton;Fulham;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Newcastle;Sunderland;ChatGPT;gpt-6-luna;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Newcastle;Sunderland;Claude;claude-sonnet-5-5;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Newcastle;Sunderland;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Newcastle;Sunderland;Perplexity;perplexity/sonar;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Newcastle;Sunderland;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Lazio;Atalanta;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Lazio;Atalanta;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Lazio;Atalanta;Gemini;gemini-3.5-flash-lite;2:2
+2026-12-06T10:16:02+02:00;2026-12-06;Lazio;Atalanta;Perplexity;perplexity/sonar;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Lazio;Atalanta;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Troyes;Lyon;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Troyes;Lyon;Claude;claude-sonnet-5-5;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Troyes;Lyon;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Troyes;Lyon;Perplexity;perplexity/sonar;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Troyes;Lyon;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Schalke;Borussia Dortmund;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Schalke;Borussia Dortmund;Claude;claude-sonnet-5-5;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Schalke;Borussia Dortmund;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Schalke;Borussia Dortmund;Perplexity;perplexity/sonar;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Schalke;Borussia Dortmund;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Athletic;Real Madrid;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Athletic;Real Madrid;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Athletic;Real Madrid;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Athletic;Real Madrid;Perplexity;perplexity/sonar;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Athletic;Real Madrid;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Rennes;Brest;ChatGPT;gpt-6-luna;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Rennes;Brest;Claude;claude-sonnet-5-5;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Rennes;Brest;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Rennes;Brest;Perplexity;perplexity/sonar;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Rennes;Brest;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Tottenham;Arsenal;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Tottenham;Arsenal;Claude;claude-sonnet-5-5;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Tottenham;Arsenal;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Tottenham;Arsenal;Perplexity;perplexity/sonar;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Tottenham;Arsenal;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Elversberg;Stuttgart;ChatGPT;gpt-6-luna;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Elversberg;Stuttgart;Claude;claude-sonnet-5-5;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Elversberg;Stuttgart;Gemini;gemini-3.5-flash-lite;1:3
+2026-12-06T10:16:02+02:00;2026-12-06;Elversberg;Stuttgart;Perplexity;perplexity/sonar;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Elversberg;Stuttgart;Grok;grok-4.7;1:2
+2026-12-06T10:16:02+02:00;2026-12-06;Juventus;Udinese;ChatGPT;gpt-6-luna;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Juventus;Udinese;Claude;claude-sonnet-5-5;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Juventus;Udinese;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Juventus;Udinese;Perplexity;perplexity/sonar;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Juventus;Udinese;Grok;grok-4.7;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Getafe;Valencia;ChatGPT;gpt-6-luna;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Getafe;Valencia;Claude;claude-sonnet-5-5;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Getafe;Valencia;Gemini;gemini-3.5-flash-lite;1:0
+2026-12-06T10:16:02+02:00;2026-12-06;Getafe;Valencia;Perplexity;perplexity/sonar;1:1
+2026-12-06T10:16:02+02:00;2026-12-06;Getafe;Valencia;Grok;grok-4.7;1:0
+2026-12-06T10:16:02+02:00;2026-12-06;Milan;Parma;ChatGPT;gpt-6-luna;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Milan;Parma;Claude;claude-sonnet-5-5;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Milan;Parma;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Milan;Parma;Perplexity;perplexity/sonar;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Milan;Parma;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Marseille;Nice;ChatGPT;gpt-6-luna;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Marseille;Nice;Claude;claude-sonnet-5-5;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Marseille;Nice;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Marseille;Nice;Perplexity;perplexity/sonar;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Marseille;Nice;Grok;grok-4.7;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;ChatGPT;gpt-6-luna;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Claude;claude-sonnet-5-5;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Perplexity;perplexity/sonar;2:1
+2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Grok;grok-4.7;2:1

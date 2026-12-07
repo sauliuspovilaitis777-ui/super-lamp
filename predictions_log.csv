@@ -232,3 +232,18 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Gemini;gemini-3.5-flash-lite;2:0
 2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Perplexity;perplexity/sonar;2:1
 2026-12-06T10:16:02+02:00;2026-12-06;Atletico Madrid;Betis;Grok;grok-4.7;2:1
+2026-12-07T10:43:19+02:00;2026-12-07;Venezia;Sassuolo;ChatGPT;gpt-6-luna;1:1
+2026-12-07T10:43:19+02:00;2026-12-07;Venezia;Sassuolo;Claude;claude-sonnet-5-5;1:1
+2026-12-07T10:43:19+02:00;2026-12-07;Venezia;Sassuolo;Gemini;gemini-3.5-flash-lite;1:1
+2026-12-07T10:43:19+02:00;2026-12-07;Venezia;Sassuolo;Perplexity;perplexity/sonar;1:1
+2026-12-07T10:43:19+02:00;2026-12-07;Venezia;Sassuolo;Grok;grok-4.7;1:2
+2026-12-07T10:43:19+02:00;2026-12-07;Fiorentina;Cagliari;ChatGPT;gpt-6-luna;2:0
+2026-12-07T10:43:19+02:00;2026-12-07;Fiorentina;Cagliari;Claude;claude-sonnet-5-5;2:1
+2026-12-07T10:43:19+02:00;2026-12-07;Fiorentina;Cagliari;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-07T10:43:19+02:00;2026-12-07;Fiorentina;Cagliari;Perplexity;perplexity/sonar;2:1
+2026-12-07T10:43:19+02:00;2026-12-07;Fiorentina;Cagliari;Grok;grok-4.7;2:1
+2026-12-07T10:43:19+02:00;2026-12-07;Sevilla;Malaga;ChatGPT;gpt-6-luna;2:0
+2026-12-07T10:43:19+02:00;2026-12-07;Sevilla;Malaga;Claude;claude-sonnet-5-5;2:1
+2026-12-07T10:43:19+02:00;2026-12-07;Sevilla;Malaga;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-07T10:43:19+02:00;2026-12-07;Sevilla;Malaga;Perplexity;perplexity/sonar;2:0
+2026-12-07T10:43:19+02:00;2026-12-07;Sevilla;Malaga;Grok;grok-4.7;2:0

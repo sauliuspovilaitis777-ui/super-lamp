@@ -1,46 +1,4 @@
 Data;Laikas;Lyga;Šeimininkai;Svečiai;Rezultatas;Trumpai1;Trumpai2
-2026-12-05;14:30;Championship;Bolton Wanderers FC;Blackburn Rovers FC;3:1;Bolton;Blackburn
-2026-12-05;14:30;Championship;Bristol City FC;Swansea City AFC;2:4;Bristol City;Swansea
-2026-12-05;14:30;Championship;Middlesbrough FC;Derby County FC;1:1;Middlesbrough;Derby County
-2026-12-05;14:30;Championship;Watford FC;Millwall FC;1:2;Watford;Millwall
-2026-12-05;14:30;Premier League;Chelsea FC;Liverpool FC;3:0;Chelsea;Liverpool
-2026-12-05;15:00;Primera Division;Real Racing Club de Santander;RC Deportivo La Coruña;1:2;Santander;Deportivo
-2026-12-05;16:00;Serie A;AC Monza;Como 1907;2:0;Monza;Como 1907
-2026-12-05;16:30;Bundesliga;1. FC Union Berlin;Hamburger SV;1:2;Union Berlin;HSV
-2026-12-05;16:30;Bundesliga;Bayer 04 Leverkusen;Borussia Mönchengladbach;3:1;Leverkusen;M'gladbach
-2026-12-05;16:30;Bundesliga;FC Augsburg;1. FC Köln;2:0;Augsburg;1. FC Köln
-2026-12-05;16:30;Bundesliga;RB Leipzig;1. FSV Mainz 05;1:3;RB Leipzig;Mainz
-2026-12-05;16:30;Bundesliga;SC Freiburg;TSG 1899 Hoffenheim;1:1;Freiburg;Hoffenheim
-2026-12-05;17:00;Championship;Cardiff City FC;Lincoln City FC;3:2;Cardiff;Lincoln City
-2026-12-05;17:00;Championship;Charlton Athletic FC;Birmingham City FC;2:1;Charlton;Birmingham
-2026-12-05;17:00;Championship;Norwich City FC;Wrexham AFC;1:1;Norwich;Wrexham
-2026-12-05;17:00;Championship;Portsmouth FC;West Bromwich Albion FC;0:2;Portsmouth;West Brom
-2026-12-05;17:00;Championship;Stoke City FC;Queens Park Rangers FC;1:0;Stoke;QPR
-2026-12-05;17:00;Championship;Wolverhampton Wanderers FC;Southampton FC;4:1;Wolverhampton;Southampton
-2026-12-05;17:00;Premier League;AFC Bournemouth;Hull City AFC;0:2;Bournemouth;Hull City
-2026-12-05;17:00;Premier League;Aston Villa FC;Crystal Palace FC;3:3;Aston Villa;Crystal Palace
-2026-12-05;17:00;Premier League;Leeds United FC;Ipswich Town FC;2:1;Leeds United;Ipswich Town
-2026-12-05;17:15;Primera Division;Rayo Vallecano de Madrid;Levante UD;2:1;Rayo Vallecano;Levante
-2026-12-05;17:30;Eredivisie;Willem II Tilburg;Feyenoord Rotterdam;1:0;Willem II;Feyenoord
-2026-12-05;17:30;Primeira Liga;CD Nacional;Sport Lisboa e Benfica;0:4;CD Nacional;SL Benfica
-2026-12-05;18:15;Ligue 1;Lille OSC;AJ Auxerre;1:1;Lille;Auxerre
-2026-12-05;18:35;Premier League;Manchester United FC;Coventry City FC;3:1;Man United;Coventry City
-2026-12-05;19:00;Serie A;Frosinone Calcio;FC Internazionale Milano;4:4;Frosinone;Inter
-2026-12-05;19:30;Bundesliga;Eintracht Frankfurt;SV Werder Bremen;2:1;Frankfurt;Bremen
-2026-12-05;19:30;Premier League;Nottingham Forest FC;Brighton & Hove Albion FC;0:0;Nottingham;Brighton Hove
-2026-12-05;19:30;Primera Division;Villarreal CF;Real Sociedad de Fútbol;3:1;Villarreal;Real Sociedad
-2026-12-05;19:45;Eredivisie;Sparta Rotterdam;NEC;0:3;Sparta;NEC
-2026-12-05;20:00;Primeira Liga;CD Santa Clara;FC Porto;2:2;Santa Clara;Porto
-2026-12-05;21:00;Eredivisie;AZ;PSV;1:2;AZ;PSV
-2026-12-05;21:45;Ligue 1;AS Monaco FC;Angers SCO;2:1;Monaco;Angers SCO
-2026-12-05;21:45;Ligue 1;Paris FC;Le Mans FC;0:0;Paris FC;Le Mans
-2026-12-05;21:45;Ligue 1;RC Strasbourg Alsace;FC Lorient;0:2;Strasbourg;Lorient
-2026-12-05;21:45;Ligue 1;Racing Club de Lens;Le Havre AC;0:1;RC Lens;Le Havre
-2026-12-05;21:45;Serie A;SSC Napoli;US Lecce;0:1;Napoli;Lecce
-2026-12-05;22:00;Eredivisie;Fortuna Sittard;PEC Zwolle;0:0;Sittard;Zwolle
-2026-12-05;22:00;Premier League;Brentford FC;Manchester City FC;1:1;Brentford;Man City
-2026-12-05;22:00;Primera Division;FC Barcelona;RC Celta de Vigo;4:1;Barça;Celta
-2026-12-05;22:30;Primeira Liga;Sporting Clube de Braga;FC Arouca;3:2;Braga;Arouca
 2026-12-06;13:15;Eredivisie;SC Heerenveen;SC Cambuur-Leeuwarden;2:1;Heerenveen;Cambuur
 2026-12-06;13:30;Serie A;Genoa CFC;Torino FC;2:2;Genoa;Torino
 2026-12-06;14:00;Championship;Burnley FC;Preston North End FC;1:1;Burnley;Preston NE
@@ -69,3 +27,20 @@ Data;Laikas;Lyga;Šeimininkai;Svečiai;Rezultatas;Trumpai1;Trumpai2
 2026-12-07;21:45;Serie A;ACF Fiorentina;Cagliari Calcio;3:1;Fiorentina;Cagliari
 2026-12-07;22:00;Primera Division;Sevilla FC;Málaga CF;6:1;Sevilla FC;Málaga
 2026-12-07;22:15;Primeira Liga;FC Alverca;Moreirense FC;4:2;Alverca;Moreirense
+2026-12-08;19:45;UEFA Champions League;Viking FK;Feyenoord Rotterdam;3:2;Viking;Feyenoord
+2026-12-08;19:45;UEFA Champions League;Villarreal CF;Sabah FK;4:2;Villarreal;Sabah FK
+2026-12-08;21:45;Championship;Blackburn Rovers FC;Norwich City FC;2:2;Blackburn;Norwich
+2026-12-08;21:45;Championship;Millwall FC;Sheffield United FC;2:2;Millwall;Sheffield Utd
+2026-12-08;21:45;Championship;Queens Park Rangers FC;Wolverhampton Wanderers FC;0:1;QPR;Wolverhampton
+2026-12-08;21:45;Championship;Swansea City AFC;Bolton Wanderers FC;1:2;Swansea;Bolton
+2026-12-08;21:45;Championship;West Bromwich Albion FC;Cardiff City FC;1:1;West Brom;Cardiff
+2026-12-08;21:45;Championship;Wrexham AFC;Charlton Athletic FC;2:0;Wrexham;Charlton
+2026-12-08;22:00;Championship;Birmingham City FC;Watford FC;3:3;Birmingham;Watford
+2026-12-08;22:00;Championship;West Ham United FC;Middlesbrough FC;0:2;West Ham;Middlesbrough
+2026-12-08;22:00;UEFA Champions League;AS Roma;Sporting Clube de Portugal;0:0;Roma;Sporting CP
+2026-12-08;22:00;UEFA Champions League;Aston Villa FC;Paris Saint-Germain FC;1:1;Aston Villa;PSG
+2026-12-08;22:00;UEFA Champions League;FC Barcelona;Manchester City FC;2:1;Barça;Man City
+2026-12-08;22:00;UEFA Champions League;FC Bayern München;SK Slavia Praha;3:5;Bayern;Slavia Praha
+2026-12-08;22:00;UEFA Champions League;Manchester United FC;RB Leipzig;1:1;Man United;RB Leipzig
+2026-12-08;22:00;UEFA Champions League;PAE AEK;Galatasaray SK;3:3;PAE AEK;Galatasaray
+2026-12-08;22:00;UEFA Champions League;SSC Napoli;Club Brugge KV;2:1;Napoli;Club Brugge

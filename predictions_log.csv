@@ -252,3 +252,23 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-09T11:05:00+02:00;2026-12-09;Rayo Vallecano;Athletic;Gemini;gemini-3.5-flash-lite;1:1
 2026-12-09T11:05:00+02:00;2026-12-09;Rayo Vallecano;Athletic;Perplexity;perplexity/sonar;1:1
 2026-12-09T11:05:00+02:00;2026-12-09;Rayo Vallecano;Athletic;Grok;grok-4.7;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Hamburg;Schalke;ChatGPT;gpt-6-luna;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Hamburg;Schalke;Claude;claude-sonnet-5-5;2:1
+2026-12-11T10:57:05+02:00;2026-12-11;Hamburg;Schalke;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-11T10:57:05+02:00;2026-12-11;Hamburg;Schalke;Perplexity;perplexity/sonar;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Hamburg;Schalke;Grok;grok-4.7;2:1
+2026-12-11T10:57:05+02:00;2026-12-11;Udinese;Frosinone;ChatGPT;gpt-6-luna;1:0
+2026-12-11T10:57:05+02:00;2026-12-11;Udinese;Frosinone;Claude;claude-sonnet-5-5;2:1
+2026-12-11T10:57:05+02:00;2026-12-11;Udinese;Frosinone;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-11T10:57:05+02:00;2026-12-11;Udinese;Frosinone;Perplexity;perplexity/sonar;1:0
+2026-12-11T10:57:05+02:00;2026-12-11;Udinese;Frosinone;Grok;grok-4.7;2:0
+2026-12-11T10:57:05+02:00;2026-12-11;Auxerre;Toulouse;ChatGPT;gpt-6-luna;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Auxerre;Toulouse;Claude;claude-sonnet-5-5;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Auxerre;Toulouse;Gemini;gemini-3.5-flash-lite;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Auxerre;Toulouse;Perplexity;perplexity/sonar;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Auxerre;Toulouse;Grok;grok-4.7;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Elche;Sevilla;ChatGPT;gpt-6-luna;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Elche;Sevilla;Claude;claude-sonnet-5-5;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Elche;Sevilla;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-11T10:57:05+02:00;2026-12-11;Elche;Sevilla;Perplexity;perplexity/sonar;1:1
+2026-12-11T10:57:05+02:00;2026-12-11;Elche;Sevilla;Grok;grok-4.7;1:2

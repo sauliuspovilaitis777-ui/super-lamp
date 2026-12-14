@@ -472,3 +472,23 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-13T10:57:21+02:00;2026-12-13;Real Madrid;Osasuna;Gemini;gemini-3.5-flash-lite;3:0
 2026-12-13T10:57:21+02:00;2026-12-13;Real Madrid;Osasuna;Perplexity;perplexity/sonar;2:0
 2026-12-13T10:57:21+02:00;2026-12-13;Real Madrid;Osasuna;Grok;grok-4.7;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Atalanta;Genoa;ChatGPT;gpt-6-luna;2:1
+2026-12-14T11:37:28+02:00;2026-12-14;Atalanta;Genoa;Claude;claude-sonnet-5-5;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Atalanta;Genoa;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Atalanta;Genoa;Perplexity;perplexity/sonar;2:1
+2026-12-14T11:37:28+02:00;2026-12-14;Atalanta;Genoa;Grok;grok-4.7;2:1
+2026-12-14T11:37:28+02:00;2026-12-14;Juventus;Monza;ChatGPT;gpt-6-luna;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Juventus;Monza;Claude;claude-sonnet-5-5;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Juventus;Monza;Gemini;gemini-3.5-flash-lite;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Juventus;Monza;Perplexity;perplexity/sonar;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Juventus;Monza;Grok;grok-4.7;2:0
+2026-12-14T11:37:28+02:00;2026-12-14;Hull City;Tottenham;ChatGPT;gpt-6-luna;1:2
+2026-12-14T11:37:28+02:00;2026-12-14;Hull City;Tottenham;Claude;claude-sonnet-5-5;1:2
+2026-12-14T11:37:28+02:00;2026-12-14;Hull City;Tottenham;Gemini;gemini-3.5-flash-lite;1:3
+2026-12-14T11:37:28+02:00;2026-12-14;Hull City;Tottenham;Perplexity;perplexity/sonar;1:2
+2026-12-14T11:37:28+02:00;2026-12-14;Hull City;Tottenham;Grok;grok-4.7;1:2
+2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;ChatGPT;gpt-6-luna;1:1
+2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Claude;claude-sonnet-5-5;1:1
+2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Gemini;gemini-3.5-flash-lite;1:1
+2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Perplexity;perplexity/sonar;1:1
+2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Grok;grok-4.7;1:1

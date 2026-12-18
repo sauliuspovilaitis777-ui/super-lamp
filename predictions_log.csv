@@ -492,3 +492,18 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Gemini;gemini-3.5-flash-lite;1:1
 2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Perplexity;perplexity/sonar;1:1
 2026-12-14T11:37:28+02:00;2026-12-14;Espanyol;Celta;Grok;grok-4.7;1:1
+2026-12-18T10:47:14+02:00;2026-12-18;Frosinone;Lazio;ChatGPT;gpt-6-luna;1:2
+2026-12-18T10:47:14+02:00;2026-12-18;Frosinone;Lazio;Claude;claude-sonnet-5-5;1:1
+2026-12-18T10:47:14+02:00;2026-12-18;Frosinone;Lazio;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-18T10:47:14+02:00;2026-12-18;Frosinone;Lazio;Perplexity;perplexity/sonar;1:2
+2026-12-18T10:47:14+02:00;2026-12-18;Frosinone;Lazio;Grok;grok-4.7;1:2
+2026-12-18T10:47:14+02:00;2026-12-18;Bayern;Werder Bremen;ChatGPT;gpt-6-luna;3:1
+2026-12-18T10:47:14+02:00;2026-12-18;Bayern;Werder Bremen;Claude;claude-sonnet-5-5;4:1
+2026-12-18T10:47:14+02:00;2026-12-18;Bayern;Werder Bremen;Gemini;gemini-3.5-flash-lite;4:1
+2026-12-18T10:47:14+02:00;2026-12-18;Bayern;Werder Bremen;Perplexity;perplexity/sonar;3:1
+2026-12-18T10:47:14+02:00;2026-12-18;Bayern;Werder Bremen;Grok;grok-4.7;3:1
+2026-12-18T10:47:14+02:00;2026-12-18;Lecce;Inter;ChatGPT;gpt-6-luna;0:2
+2026-12-18T10:47:14+02:00;2026-12-18;Lecce;Inter;Claude;claude-sonnet-5-5;0:2
+2026-12-18T10:47:14+02:00;2026-12-18;Lecce;Inter;Gemini;gemini-3.5-flash-lite;0:2
+2026-12-18T10:47:14+02:00;2026-12-18;Lecce;Inter;Perplexity;perplexity/sonar;0:2
+2026-12-18T10:47:14+02:00;2026-12-18;Lecce;Inter;Grok;grok-4.7;1:2

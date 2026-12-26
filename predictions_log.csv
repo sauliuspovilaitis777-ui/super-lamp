@@ -687,3 +687,38 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-21T10:25:08+02:00;2026-12-21;Athletic;Betis;Gemini;gemini-3.5-flash-lite;2:1
 2026-12-21T10:25:08+02:00;2026-12-21;Athletic;Betis;Perplexity;perplexity/sonar;1:0
 2026-12-21T10:25:08+02:00;2026-12-21;Athletic;Betis;Grok;grok-4.7;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Aston Villa;Leeds;ChatGPT;gpt-6-luna;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Aston Villa;Leeds;Claude;claude-sonnet-5-5;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Aston Villa;Leeds;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Aston Villa;Leeds;Perplexity;perplexity/sonar;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Aston Villa;Leeds;Grok;grok-4.7;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Everton;Sunderland;ChatGPT;gpt-6-luna;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Everton;Sunderland;Claude;claude-sonnet-5-5;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Everton;Sunderland;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Everton;Sunderland;Perplexity;perplexity/sonar;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Everton;Sunderland;Grok;grok-4.7;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Fulham;Brighton;ChatGPT;gpt-6-luna;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Fulham;Brighton;Claude;claude-sonnet-5-5;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Fulham;Brighton;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Fulham;Brighton;Perplexity;perplexity/sonar;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Fulham;Brighton;Grok;grok-4.7;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Ipswich;Brentford;ChatGPT;gpt-6-luna;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Ipswich;Brentford;Claude;claude-sonnet-5-5;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Ipswich;Brentford;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Ipswich;Brentford;Perplexity;perplexity/sonar;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Ipswich;Brentford;Grok;grok-4.7;1:1
+2026-12-26T10:41:08+02:00;2026-12-26;Tottenham;Bournemouth;ChatGPT;gpt-6-luna;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Tottenham;Bournemouth;Claude;claude-sonnet-5-5;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Tottenham;Bournemouth;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Tottenham;Bournemouth;Perplexity;perplexity/sonar;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Tottenham;Bournemouth;Grok;grok-4.7;2:1
+2026-12-26T10:41:08+02:00;2026-12-26;Hull City;Liverpool;ChatGPT;gpt-6-luna;0:2
+2026-12-26T10:41:08+02:00;2026-12-26;Hull City;Liverpool;Claude;claude-sonnet-5-5;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Hull City;Liverpool;Gemini;gemini-3.5-flash-lite;0:3
+2026-12-26T10:41:08+02:00;2026-12-26;Hull City;Liverpool;Perplexity;perplexity/sonar;1:3
+2026-12-26T10:41:08+02:00;2026-12-26;Hull City;Liverpool;Grok;grok-4.7;0:2
+2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;ChatGPT;gpt-6-luna;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Claude;claude-sonnet-5-5;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Perplexity;perplexity/sonar;1:2
+2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Grok;grok-4.7;1:2

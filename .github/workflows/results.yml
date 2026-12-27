@@ -2,6 +2,7 @@ name: Rezultatai
 on:
   schedule:
     - cron: "30 7 * * *"
+    - cron: "30 13 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write

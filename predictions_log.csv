@@ -722,3 +722,18 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Gemini;gemini-3.5-flash-lite;1:2
 2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Perplexity;perplexity/sonar;1:2
 2026-12-26T10:41:08+02:00;2026-12-26;Newcastle;Manchester City;Grok;grok-4.7;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Coventry;Chelsea;ChatGPT;gpt-6-luna;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Coventry;Chelsea;Claude;claude-sonnet-5-5;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Coventry;Chelsea;Gemini;gemini-3.5-flash-lite;1:3
+2026-12-27T10:41:38+02:00;2026-12-27;Coventry;Chelsea;Perplexity;perplexity/sonar;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Coventry;Chelsea;Grok;grok-4.7;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Manchester United;Nottingham Forest;ChatGPT;gpt-6-luna;2:1
+2026-12-27T10:41:38+02:00;2026-12-27;Manchester United;Nottingham Forest;Claude;claude-sonnet-5-5;2:1
+2026-12-27T10:41:38+02:00;2026-12-27;Manchester United;Nottingham Forest;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-27T10:41:38+02:00;2026-12-27;Manchester United;Nottingham Forest;Perplexity;perplexity/sonar;2:1
+2026-12-27T10:41:38+02:00;2026-12-27;Manchester United;Nottingham Forest;Grok;grok-4.7;2:1
+2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;ChatGPT;gpt-6-luna;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Claude;claude-sonnet-5-5;0:2
+2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Perplexity;perplexity/sonar;1:2
+2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Grok;grok-4.7;1:2

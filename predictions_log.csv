@@ -737,3 +737,18 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Gemini;gemini-3.5-flash-lite;1:2
 2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Perplexity;perplexity/sonar;1:2
 2026-12-27T10:41:38+02:00;2026-12-27;Crystal Palace;Arsenal;Grok;grok-4.7;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Hull City;Leeds;ChatGPT;gpt-6-luna;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Hull City;Leeds;Claude;claude-sonnet-5-5;1:1
+2026-12-29T10:10:38+02:00;2026-12-29;Hull City;Leeds;Gemini;gemini-3.5-flash-lite;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Hull City;Leeds;Perplexity;perplexity/sonar;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Hull City;Leeds;Grok;grok-4.7;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Tottenham;Brighton;ChatGPT;gpt-6-luna;2:1
+2026-12-29T10:10:38+02:00;2026-12-29;Tottenham;Brighton;Claude;claude-sonnet-5-5;2:1
+2026-12-29T10:10:38+02:00;2026-12-29;Tottenham;Brighton;Gemini;gemini-3.5-flash-lite;2:1
+2026-12-29T10:10:38+02:00;2026-12-29;Tottenham;Brighton;Perplexity;perplexity/sonar;2:1
+2026-12-29T10:10:38+02:00;2026-12-29;Tottenham;Brighton;Grok;grok-4.7;2:1
+2026-12-29T10:10:38+02:00;2026-12-29;Everton;Manchester City;ChatGPT;gpt-6-luna;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Everton;Manchester City;Claude;claude-sonnet-5-5;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Everton;Manchester City;Gemini;gemini-3.5-flash-lite;1:3
+2026-12-29T10:10:38+02:00;2026-12-29;Everton;Manchester City;Perplexity;perplexity/sonar;1:2
+2026-12-29T10:10:38+02:00;2026-12-29;Everton;Manchester City;Grok;grok-4.7;1:2

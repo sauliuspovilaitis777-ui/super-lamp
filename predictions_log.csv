@@ -787,3 +787,8 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2026-12-30T10:03:30+02:00;2026-12-30;Ipswich;Chelsea;Gemini;gemini-3.5-flash-lite;1:3
 2026-12-30T10:03:30+02:00;2026-12-30;Ipswich;Chelsea;Perplexity;perplexity/sonar;1:2
 2026-12-30T10:03:30+02:00;2026-12-30;Ipswich;Chelsea;Grok;grok-4.7;1:2
+2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;ChatGPT;gpt-6-luna;1:1
+2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Claude;claude-sonnet-5-5;1:1
+2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Gemini;gemini-3.5-flash-lite;1:1
+2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Perplexity;perplexity/sonar;1:1
+2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Grok;grok-4.7;2:1

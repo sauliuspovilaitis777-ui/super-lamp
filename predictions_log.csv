@@ -792,3 +792,108 @@ Užklausta;Data;Šeimininkai;Svečiai;AI;Modelis;Prognozė
 2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Gemini;gemini-3.5-flash-lite;1:1
 2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Perplexity;perplexity/sonar;1:1
 2027-01-01T10:10:29+02:00;2027-01-01;Leeds;Everton;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Cagliari;Genoa;ChatGPT;gpt-6-luna;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Cagliari;Genoa;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Cagliari;Genoa;Gemini;gemini-3.5-flash-lite;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Cagliari;Genoa;Perplexity;perplexity/sonar;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Cagliari;Genoa;Grok;grok-4.7;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brighton;Manchester United;ChatGPT;gpt-6-luna;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brighton;Manchester United;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brighton;Manchester United;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brighton;Manchester United;Perplexity;perplexity/sonar;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brighton;Manchester United;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Rayo Vallecano;Atletico Madrid;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Rayo Vallecano;Atletico Madrid;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Rayo Vallecano;Atletico Madrid;Gemini;gemini-3.5-flash-lite;0:2
+2027-01-02T13:22:10+02:00;2027-01-02;Rayo Vallecano;Atletico Madrid;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Rayo Vallecano;Atletico Madrid;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Fiorentina;Lazio;ChatGPT;gpt-6-luna;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Fiorentina;Lazio;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Fiorentina;Lazio;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Fiorentina;Lazio;Perplexity;perplexity/sonar;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Fiorentina;Lazio;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Torino;Venezia;ChatGPT;gpt-6-luna;1:0
+2027-01-02T13:22:10+02:00;2027-01-02;Torino;Venezia;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Torino;Venezia;Gemini;gemini-3.5-flash-lite;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Torino;Venezia;Perplexity;perplexity/sonar;1:0
+2027-01-02T13:22:10+02:00;2027-01-02;Torino;Venezia;Grok;grok-4.7;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Arsenal;Ipswich;ChatGPT;gpt-6-luna;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Arsenal;Ipswich;Claude;claude-sonnet-5-5;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Arsenal;Ipswich;Gemini;gemini-3.5-flash-lite;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Arsenal;Ipswich;Perplexity;perplexity/sonar;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Arsenal;Ipswich;Grok;grok-4.7;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Brentford;Crystal Palace;ChatGPT;gpt-6-luna;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brentford;Crystal Palace;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brentford;Crystal Palace;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brentford;Crystal Palace;Perplexity;perplexity/sonar;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brentford;Crystal Palace;Grok;grok-4.7;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Liverpool;Coventry;ChatGPT;gpt-6-luna;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Liverpool;Coventry;Claude;claude-sonnet-5-5;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Liverpool;Coventry;Gemini;gemini-3.5-flash-lite;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Liverpool;Coventry;Perplexity;perplexity/sonar;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Liverpool;Coventry;Grok;grok-4.7;3:0
+2027-01-02T13:22:10+02:00;2027-01-02;Nottingham Forest;Fulham;ChatGPT;gpt-6-luna;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Nottingham Forest;Fulham;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Nottingham Forest;Fulham;Gemini;gemini-3.5-flash-lite;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Nottingham Forest;Fulham;Perplexity;perplexity/sonar;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Nottingham Forest;Fulham;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Sunderland;Hull City;ChatGPT;gpt-6-luna;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Sunderland;Hull City;Claude;claude-sonnet-5-5;1:0
+2027-01-02T13:22:10+02:00;2027-01-02;Sunderland;Hull City;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Sunderland;Hull City;Perplexity;perplexity/sonar;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Sunderland;Hull City;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Levante;Valencia;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Levante;Valencia;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Levante;Valencia;Gemini;gemini-3.5-flash-lite;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Levante;Valencia;Perplexity;perplexity/sonar;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Levante;Valencia;Grok;grok-4.7;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Brest;Marseille;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Brest;Marseille;Claude;claude-sonnet-5-5;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Brest;Marseille;Gemini;gemini-3.5-flash-lite;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Brest;Marseille;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Brest;Marseille;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Roma;Frosinone;ChatGPT;gpt-6-luna;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Roma;Frosinone;Claude;claude-sonnet-5-5;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Roma;Frosinone;Gemini;gemini-3.5-flash-lite;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Roma;Frosinone;Perplexity;perplexity/sonar;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Roma;Frosinone;Grok;grok-4.7;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Bournemouth;Aston Villa;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Bournemouth;Aston Villa;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Bournemouth;Aston Villa;Gemini;gemini-3.5-flash-lite;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Bournemouth;Aston Villa;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Bournemouth;Aston Villa;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Real Sociedad;Osasuna;ChatGPT;gpt-6-luna;1:0
+2027-01-02T13:22:10+02:00;2027-01-02;Real Sociedad;Osasuna;Claude;claude-sonnet-5-5;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Real Sociedad;Osasuna;Gemini;gemini-3.5-flash-lite;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Real Sociedad;Osasuna;Perplexity;perplexity/sonar;1:0
+2027-01-02T13:22:10+02:00;2027-01-02;Real Sociedad;Osasuna;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monza;Milan;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Monza;Milan;Claude;claude-sonnet-5-5;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Monza;Milan;Gemini;gemini-3.5-flash-lite;0:2
+2027-01-02T13:22:10+02:00;2027-01-02;Monza;Milan;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Monza;Milan;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Espanyol;Barcelona;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Espanyol;Barcelona;Claude;claude-sonnet-5-5;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Espanyol;Barcelona;Gemini;gemini-3.5-flash-lite;1:3
+2027-01-02T13:22:10+02:00;2027-01-02;Espanyol;Barcelona;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Espanyol;Barcelona;Grok;grok-4.7;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Lorient;Auxerre;ChatGPT;gpt-6-luna;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Lorient;Auxerre;Claude;claude-sonnet-5-5;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Lorient;Auxerre;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Lorient;Auxerre;Perplexity;perplexity/sonar;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Lorient;Auxerre;Grok;grok-4.7;1:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monaco;Nice;ChatGPT;gpt-6-luna;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monaco;Nice;Claude;claude-sonnet-5-5;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monaco;Nice;Gemini;gemini-3.5-flash-lite;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monaco;Nice;Perplexity;perplexity/sonar;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Monaco;Nice;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Toulouse;Angers;ChatGPT;gpt-6-luna;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Toulouse;Angers;Claude;claude-sonnet-5-5;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Toulouse;Angers;Gemini;gemini-3.5-flash-lite;2:0
+2027-01-02T13:22:10+02:00;2027-01-02;Toulouse;Angers;Perplexity;perplexity/sonar;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Toulouse;Angers;Grok;grok-4.7;2:1
+2027-01-02T13:22:10+02:00;2027-01-02;Troyes;Rennes;ChatGPT;gpt-6-luna;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Troyes;Rennes;Claude;claude-sonnet-5-5;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Troyes;Rennes;Gemini;gemini-3.5-flash-lite;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Troyes;Rennes;Perplexity;perplexity/sonar;1:2
+2027-01-02T13:22:10+02:00;2027-01-02;Troyes;Rennes;Grok;grok-4.7;1:2
